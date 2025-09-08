@@ -35,14 +35,14 @@
 // }
 
 // Problem 3
-#include <iostream>
-using namespace std;
-
-int main() {
-    cout << "\" I am standing \" on the edge of some crazy cliff. \n";
-    cout << " "
-
-
+// #include <iostream>
+// using namespace std;
+//
+// int main() {
+//     cout << "\" I am standing \" on the edge of some crazy cliff. \n";
+//     cout << " "
+//
+//
 
 }
 
